@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="386" viewBox="0 0 800 386" role="img" aria-label="snraw fastfetch profile">
+  <defs>
+    <linearGradient id="artGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74c7ec" />
+      <stop offset="50%" stop-color="#89b4fa" />
+      <stop offset="100%" stop-color="#cba6f7" />
+    </linearGradient>
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 14px;
+      }
+      .title { font-size: 12px; fill: #a6adc8; }
+      .art { fill: url(#artGrad); }
+      .user { fill: #89b4fa; font-weight: 700; }
+      .at { fill: #cdd6f4; }
+      .host { fill: #cba6f7; font-weight: 700; }
+      .sep { fill: #45475a; }
+      .k-sys { fill: #89b4fa; font-weight: 700; }
+      .k-dev { fill: #a6e3a1; font-weight: 700; }
+      .k-me { fill: #fab387; font-weight: 700; }
+      .val { fill: #cdd6f4; }
+    </style>
+  </defs>
+
+  <!-- Terminal window -->
+  <rect x="1" y="1" width="798" height="384" rx="12" fill="#1e1e2e" stroke="#313244" stroke-width="1.5" />
+
+  <!-- Title bar -->
+  <circle cx="24" cy="20" r="6" fill="#f38ba8" />
+  <circle cx="44" cy="20" r="6" fill="#f9e2af" />
+  <circle cx="64" cy="20" r="6" fill="#a6e3a1" />
+  <text x="400" y="24" text-anchor="middle" class="title">snraw@github — fastfetch</text>
+  <line x1="1" y1="38" x2="799" y2="38" stroke="#313244" stroke-width="1" />
+
+  <!-- Left column: Braille art -->
+  <g class="art">
+    <text x="28" y="68">⣇⣿⠘⣿⣿⣿⡿⡿⣟⣟⢟⢟⢝⠵⡝⣿⡿⢂⣼⣿⣷⣌⠩⡫⡻⣝⠹⢿⣿⣷</text>
+    <text x="28" y="88">⡆⣿⣆⠱⣝⡵⣝⢅⠙⣿⢕⢕⢕⢕⢝⣥⢒⠅⣿⣿⣿⡿⣳⣌⠪⡪⣡⢑⢝⣇</text>
+    <text x="28" y="108">⡆⣿⣿⣦⠹⣳⣳⣕⢅⠈⢗⢕⢕⢕⢕⢕⢈⢆⠟⠋⠉⠁⠉⠉⠁⠈⠼⢐⢕⢽</text>
+    <text x="28" y="128">⡗⢰⣶⣶⣦⣝⢝⢕⢕⠅⡆⢕⢕⢕⢕⢕⣴⠏⣠⡶⠛⡉⡉⡛⢶⣦⡀⠐⣕⢕</text>
+    <text x="28" y="148">⡝⡄⢻⢟⣿⣿⣷⣕⣕⣅⣿⣔⣕⣵⣵⣿⣿⢠⣿⢠⣮⡈⣌⠨⠅⠹⣷⡀⢱⢕</text>
+    <text x="28" y="168">⡝⡵⠟⠈⢀⣀⣀⡀⠉⢿⣿⣿⣿⣿⣿⣿⣿⣼⣿⢈⡋⠴⢿⡟⣡⡇⣿⡇⡀⢕</text>
+    <text x="28" y="188">⡝⠁⣠⣾⠟⡉⡉⡉⠻⣦⣻⣿⣿⣿⣿⣿⣿⣿⣿⣧⠸⣿⣦⣥⣿⡇⡿⣰⢗⢄</text>
+    <text x="28" y="208">⠁⢰⣿⡏⣴⣌⠈⣌⠡⠈⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣬⣉⣉⣁⣄⢖⢕⢕⢕</text>
+    <text x="28" y="228">⡀⢻⣿⡇⢙⠁⠴⢿⡟⣡⡆⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣵⣵⣿</text>
+    <text x="28" y="248">⡻⣄⣻⣿⣌⠘⢿⣷⣥⣿⠇⣿⣿⣿⣿⣿⣿⠛⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿</text>
+    <text x="28" y="268">⣷⢄⠻⣿⣟⠿⠦⠍⠉⣡⣾⣿⣿⣿⣿⣿⣿⢸⣿⣦⠙⣿⣿⣿⣿⣿⣿⣿⣿⠟</text>
+    <text x="28" y="288">⡕⡑⣑⣈⣻⢗⢟⢞⢝⣻⣿⣿⣿⣿⣿⣿⣿⠸⣿⠿⠃⣿⣿⣿⣿⣿⣿⡿⠁⣠</text>
+    <text x="28" y="308">⡝⡵⡈⢟⢕⢕⢕⢕⣵⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣿⣿⣿⣿⣿⠿⠋⣀⣈⠙</text>
+    <text x="28" y="328">⡝⡵⡕⡀⠑⠳⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠛⢉⡠⡲⡫⡪⡪⡣</text>
+  </g>
+
+  <!-- Right column: Profile details -->
+  <text x="335" y="68"><tspan class="user">snraw</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
+  <text x="335" y="88" class="sep">────────────</text>
+
+  <text x="335" y="108" class="k-sys">OS:</text>
+  <text x="435" y="108" class="val">Fedora Linux 45 (Workstation)</text>
+
+  <text x="335" y="128" class="k-sys">DE / WM:</text>
+  <text x="435" y="128" class="val">GNOME 51.1 (Mutter / Wayland)</text>
+
+  <text x="335" y="148" class="k-sys">Shell:</text>
+  <text x="435" y="148" class="val">zsh + Neovim</text>
+
+  <text x="335" y="168" class="k-sys">Location:</text>
+  <text x="435" y="168" class="val">Philippines (UTC+8)</text>
+
+  <text x="335" y="188" class="k-sys">Uptime:</text>
+  <text x="435" y="188" class="val">4 yrs coding</text>
+
+  <text x="335" y="228" class="k-dev">Languages:</text>
+  <text x="435" y="228" class="val">C, Python, TypeScript</text>
+
+  <text x="335" y="248" class="k-dev">Stack:</text>
+  <text x="435" y="248" class="val">...</text>
+
+  <text x="335" y="268" class="k-dev">Tools:</text>
+  <text x="435" y="268" class="val">Git, Docker, uv</text>
+
+  <text x="335" y="288" class="k-dev">Learning:</text>
+  <text x="435" y="288" class="val">...</text>
+
+  <text x="335" y="308" class="k-me">Hobbies:</text>
+  <text x="435" y="308" class="val">Anime, Gaming, Keyboards</text>
+
+  <text x="335" y="328" class="k-me">Contact:</text>
+  <text x="435" y="328" class="val">your@email.com</text>
+
+  <!-- Color palette swatches -->
+  <g>
+    <rect x="335" y="346" width="24" height="12" rx="2" fill="#45475a" />
+    <rect x="363" y="346" width="24" height="12" rx="2" fill="#f38ba8" />
+    <rect x="391" y="346" width="24" height="12" rx="2" fill="#a6e3a1" />
+    <rect x="419" y="346" width="24" height="12" rx="2" fill="#f9e2af" />
+    <rect x="447" y="346" width="24" height="12" rx="2" fill="#89b4fa" />
+    <rect x="475" y="346" width="24" height="12" rx="2" fill="#f5c2e7" />
+    <rect x="503" y="346" width="24" height="12" rx="2" fill="#94e2d5" />
+    <rect x="531" y="346" width="24" height="12" rx="2" fill="#cdd6f4" />
+  </g>
+</svg>
