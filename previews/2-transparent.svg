@@ -38,19 +38,19 @@
   </g>
 
   <!-- Info -->
-  <text x="315" y="24" class="hdr">snraw@github</text>
-  <text x="315" y="44" class="muted">────────────</text>
+  <text x="340" y="24" class="hdr">snraw@github</text>
+  <text x="340" y="44" class="muted">────────────</text>
 
-  <text x="315" y="64" class="key">OS:</text>        <text x="415" y="64" class="val">Fedora Linux 45 (Workstation)</text>
-  <text x="315" y="84" class="key">DE / WM:</text>   <text x="415" y="84" class="val">GNOME 51.1 (Mutter / Wayland)</text>
-  <text x="315" y="104" class="key">Shell:</text>    <text x="415" y="104" class="val">zsh + Neovim</text>
-  <text x="315" y="124" class="key">Location:</text> <text x="415" y="124" class="val">Philippines (UTC+8)</text>
-  <text x="315" y="144" class="key">Uptime:</text>   <text x="415" y="144" class="val">4 yrs coding</text>
+  <text x="340" y="64" class="key">OS:</text>        <text x="440" y="64" class="val">Fedora Linux 45 (Workstation)</text>
+  <text x="340" y="84" class="key">DE / WM:</text>   <text x="440" y="84" class="val">GNOME 51.1 (Mutter / Wayland)</text>
+  <text x="340" y="104" class="key">Shell:</text>    <text x="440" y="104" class="val">zsh + Neovim</text>
+  <text x="340" y="124" class="key">Location:</text> <text x="440" y="124" class="val">Philippines (UTC+8)</text>
+  <text x="340" y="144" class="key">Uptime:</text>   <text x="440" y="144" class="val">4 yrs coding</text>
 
-  <text x="315" y="184" class="key">Languages:</text><text x="415" y="184" class="val">C, Python, TypeScript</text>
-  <text x="315" y="204" class="key">Stack:</text>    <text x="415" y="204" class="val">...</text>
-  <text x="315" y="224" class="key">Tools:</text>    <text x="415" y="224" class="val">Git, Docker, uv</text>
-  <text x="315" y="244" class="key">Learning:</text> <text x="415" y="244" class="val">...</text>
-  <text x="315" y="264" class="key">Hobbies:</text>  <text x="415" y="264" class="val">Anime, Gaming, Keyboards</text>
-  <text x="315" y="284" class="key">Contact:</text>  <text x="415" y="284" class="val">your@email.com</text>
+  <text x="340" y="184" class="key">Languages:</text><text x="440" y="184" class="val">C, Python, TypeScript</text>
+  <text x="340" y="204" class="key">Stack:</text>    <text x="440" y="204" class="val">...</text>
+  <text x="340" y="224" class="key">Tools:</text>    <text x="440" y="224" class="val">Git, Docker, uv</text>
+  <text x="340" y="244" class="key">Learning:</text> <text x="440" y="244" class="val">...</text>
+  <text x="340" y="264" class="key">Hobbies:</text>  <text x="440" y="264" class="val">Anime, Gaming, Keyboards</text>
+  <text x="340" y="284" class="key">Contact:</text>  <text x="440" y="284" class="val">your@email.com</text>
 </svg>

@@ -52,45 +52,45 @@
   </g>
 
   <!-- Right column: Profile details -->
-  <text x="335" y="68"><tspan class="user">snraw</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
-  <text x="335" y="88" class="sep">────────────</text>
+  <text x="370" y="68"><tspan class="user">snraw</tspan><tspan class="at">@</tspan><tspan class="host">github</tspan></text>
+  <text x="370" y="88" class="sep">────────────</text>
 
-  <text x="335" y="108" class="k-sys">OS:</text>
-  <text x="435" y="108" class="val">Fedora Linux 45 (Workstation)</text>
+  <text x="370" y="108" class="k-sys">OS:</text>
+  <text x="470" y="108" class="val">Fedora Linux 45 (Workstation)</text>
 
-  <text x="335" y="128" class="k-sys">DE / WM:</text>
-  <text x="435" y="128" class="val">GNOME 51.1 (Mutter / Wayland)</text>
+  <text x="370" y="128" class="k-sys">DE / WM:</text>
+  <text x="470" y="128" class="val">GNOME 51.1 (Mutter / Wayland)</text>
 
-  <text x="335" y="148" class="k-sys">Shell:</text>
-  <text x="435" y="148" class="val">zsh + Neovim</text>
+  <text x="370" y="148" class="k-sys">Shell:</text>
+  <text x="470" y="148" class="val">zsh + Neovim</text>
 
-  <text x="335" y="168" class="k-sys">Location:</text>
-  <text x="435" y="168" class="val">Philippines (UTC+8)</text>
+  <text x="370" y="168" class="k-sys">Location:</text>
+  <text x="470" y="168" class="val">Philippines (UTC+8)</text>
 
-  <text x="335" y="188" class="k-sys">Uptime:</text>
-  <text x="435" y="188" class="val">4 yrs coding</text>
+  <text x="370" y="188" class="k-sys">Uptime:</text>
+  <text x="470" y="188" class="val">4 yrs coding</text>
 
-  <text x="335" y="228" class="k-dev">Languages:</text>
-  <text x="435" y="228" class="val">C, Python, TypeScript</text>
+  <text x="370" y="228" class="k-dev">Languages:</text>
+  <text x="470" y="228" class="val">C, Python, TypeScript</text>
 
-  <text x="335" y="248" class="k-dev">Stack:</text>
-  <text x="435" y="248" class="val">...</text>
+  <text x="370" y="248" class="k-dev">Stack:</text>
+  <text x="470" y="248" class="val">...</text>
 
-  <text x="335" y="268" class="k-dev">Tools:</text>
-  <text x="435" y="268" class="val">Git, Docker, uv</text>
+  <text x="370" y="268" class="k-dev">Tools:</text>
+  <text x="470" y="268" class="val">Git, Docker, uv</text>
 
-  <text x="335" y="288" class="k-dev">Learning:</text>
-  <text x="435" y="288" class="val">...</text>
+  <text x="370" y="288" class="k-dev">Learning:</text>
+  <text x="470" y="288" class="val">...</text>
 
-  <text x="335" y="308" class="k-me">Hobbies:</text>
-  <text x="435" y="308" class="val">Anime, Gaming, Keyboards</text>
+  <text x="370" y="308" class="k-me">Hobbies:</text>
+  <text x="470" y="308" class="val">Anime, Gaming, Keyboards</text>
 
-  <text x="335" y="328" class="k-me">Contact:</text>
-  <text x="435" y="328" class="val">your@email.com</text>
+  <text x="370" y="328" class="k-me">Contact:</text>
+  <text x="470" y="328" class="val">your@email.com</text>
 
   <!-- Color palette swatches -->
   <g>
-    <rect x="335" y="346" width="24" height="12" rx="2" fill="#45475a" />
+    <rect x="370" y="346" width="24" height="12" rx="2" fill="#45475a" />
     <rect x="363" y="346" width="24" height="12" rx="2" fill="#f38ba8" />
     <rect x="391" y="346" width="24" height="12" rx="2" fill="#a6e3a1" />
     <rect x="419" y="346" width="24" height="12" rx="2" fill="#f9e2af" />
